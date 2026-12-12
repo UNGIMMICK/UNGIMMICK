@@ -1,16 +1,32 @@
-## Hi there 👋
+# 오권욱 | 백엔드·데이터 처리
 
-<!--
-**UNGIMMICK/UNGIMMICK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+입력 데이터가 누락되거나 기준을 충족하지 못하는 경우를 찾아내고, 그 판단 기준을 코드에 반영하는 데 관심이 있습니다. 아래는 금융권 IT의 증빙 검증·데이터 정합성 업무와 연결해 볼 수 있는 프로젝트입니다.
 
-Here are some ideas to get you started:
+## 대표 프로젝트
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 1. PortProof 부산 | 냉동화물·매출채권 증빙 심사
+**개인 프로토타입 · Node.js, SHA-256, Solana Memo, Token-2022, LiteSVM**
+
+입고 확인서·온도 기록·채권 명세를 대조하는 절차와 발행 보류 기준을 설계하고, Codex를 활용해 시연을 구성했습니다. 파일 해시가 모두 일치해도 온도 기준을 넘거나 화물과 채권이 연결되지 않으면 보류합니다. 정상 건은 로컬에서 양도 불가 심사 증표를 한 개만 발행합니다. 합성 데이터 기반이며 공개망 배포나 실거래는 포함하지 않습니다.
+
+[저장소에서 소스·테스트 보기](https://github.com/UNGIMMICK/portproof-busan) · [웹 데모](https://portproof-busan.ekfrif74.chatgpt.site/)
+
+### 2. 도서 데이터 처리 자동화 | 병합 누락 탐지
+**SSAFY 2인 프로젝트 · 2026.08–09 · Python · 사례 요약**
+
+가격·리뷰·카테고리 집계를 구현했습니다. 병합은 오류 없이 끝났지만 일부 파일이 빠져, 원본 목록과 결과를 대조해 누락 조건을 찾았습니다. 파일 예외 처리를 수정하고 20·500·2,000권 입력에서 다시 확인했습니다. 집계·분류·병합 등 팀에서 10여 개 기능을 구현했습니다.
+
+### 3. 책의 흐름 | 도서 데이터 탐색 대시보드
+**SSAFY 교육 프로젝트 · Vue 3, JavaScript, Chart.js, ECharts**
+
+도서 탐색 화면과 대시보드를 구성했습니다. 장르·발행 연도·평점으로 필터링한 같은 목록을 세 차트에 전달하고, JSONL 결측값과 장르 표기를 정리했습니다. 연도별 평균 판매량에는 표본 수도 함께 표시했습니다. 개발 환경에서 1만 건으로 확인했으며 공개 데모는 합성 도서 360건을 사용합니다.
+
+[웹 데모](https://book-flow-pjt11.ekfrif74.chatgpt.site/)
+
+### 4. 딥페이크 방어 이미지 전처리 | 보안 연구
+**국립부경대학교 캡스톤 후속 연구 · 한국통신학회 학술발표회 공동저자**
+
+이미지 600장으로 전처리 전후의 구조적 유사도(SSIM)와 분류기 실험 결과를 비교했습니다. 초기 기법은 Streamlit 시제품으로 시연했으며, 후속 기법은 처리 시간 한계로 실시간 서비스까지 구현하지 않았습니다.
+
+[한국통신학회 학술발표회 안내](https://conf.kics.or.kr/2025s/board/article/4620)
+
